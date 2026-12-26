@@ -28,7 +28,7 @@ Von den 60 Angeboten waren 38 Gutscheine und 22 Aktionen.
 | 3 | Katalog mit Preisvergleich | Partnerprogramme geben die Nutzung frei | wartet auf Freigabe |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Affiliate-Netzwerk"] --> B["Abruf"] --> C{"Vollständig, gültig, nicht doppelt?"}
   C -- nein --> D["Nicht anzeigen"]
   C -- ja --> E["Als Werbung kennzeichnen"] --> F["Anzeige auf der Plattform"]

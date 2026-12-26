@@ -26,11 +26,6 @@ Produktidee, Anforderungen an die Tourenlogik, Kostenmodell und Abnahme jeder Ve
 | 4. Test mit Fahrern | mehrere Wochen im Alltag | nächster Schritt |
 | 5. Entscheidung über den Verkauf | nur bei gutem Testergebnis | offen |
 
-```mermaid
-flowchart LR
-  A["Aufträge des Tages"] --> B["Fristen und Bahnverbindungen prüfen"] --> C["Einzelfahrten und Rundtouren rechnen"] --> D["Verspätung durchspielen"] --> E["Zwei Empfehlungen"] --> F["Fahrer entscheidet"]
-```
-
 ## Entscheidungen
 
 **Aufträge automatisch annehmen?** Nein. Das Werkzeug liest und empfiehlt, der Fahrer klickt selbst. Das senkt rechtliche Risiken, und die Entscheidung bleibt beim Fahrer.

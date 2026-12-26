@@ -38,7 +38,7 @@ Ich habe Umfang, Termine und Kosten je Produkt geplant, die Hersteller gesteuert
 | 6. Nachschub | Bestand beobachten, nachbestellen | Wiederholung ab Phase 4 |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Marktprüfung"] --> B["Hersteller und Muster"] --> C["Verpackung und Kennzeichnung"] --> D{"Checkliste vollständig?"}
   D -- nein --> C
   D -- ja --> E["Sendung"] --> F["Verkaufsstart"] --> G["Nachschub"]

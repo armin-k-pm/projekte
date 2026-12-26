@@ -38,7 +38,7 @@ Zum Sortiment gehörten 423 Hauptartikel mit 1.652 Varianten nach Größe, Farbe
 | 4. Ausbau | weitere Länder, unter anderem Frankreich, Niederlande, Polen und Schweden, dazu Amazon Business | Verkauf über mehrere Länder und an Firmenkunden |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Berichte auswerten"] --> B{"Artikel lieferbar?"}
   B -- nein --> C["Werbung drosseln, Einkauf fragen"]
   B -- ja --> D{"Kosten im Rahmen?"}

@@ -25,12 +25,6 @@ Ich habe den Projektleiter unterstützt, Aufgaben nachgehalten und Termine mit d
 | 3. Darstellung | Angebote verständlich auf Persisch | Anforderungen mit abgestimmt |
 | 4. Übergabe | Dokumentation für ein anderes Team | mit vorbereitet |
 
-```mermaid
-flowchart LR
-  A["Reisende suchen auf Persisch"] --> B["Plattform"] --> C["Schnittstellen der Hotelanbieter"]
-  C --> D["Hotels, Zimmer, Preise, Stornoregeln"] --> E["Anzeige auf Persisch"]
-```
-
 ## Worauf es bei solchen Anbindungen ankommt
 
 *Prüfliste, heute zusammengestellt.*

@@ -38,7 +38,7 @@ Ich habe Zeit, Budget, Ressourcen und Risiken geplant, die Arbeit des Teams gest
 | 6. Einstellung | Kunden informieren, Guthaben auflösen, Plattform abschalten | alle Verträge beendet sind |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Anforderungen"] --> B["Partnerwahl"] --> C["Umsetzung"]
   C --> D{"Fachfälle geprüft?"}
   D -- nein --> C

@@ -35,7 +35,7 @@ Ich habe festgelegt, welche Fragen das Werkzeug beantwortet und welche nicht. Di
 | 4. Beim Kunden einrichten | Anpassung an Konto und Sortiment | Abnahme vor der Nutzung |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Verkäufer lädt Bericht"] --> B["Prüfung der Datei"] --> C{"Alle Angaben da?"}
   C -- nein --> D["Lücke anzeigen"]
   C -- ja --> E["Berechnung im Browser"] --> F["Empfehlung mit Rechenweg"] --> G["Verkäufer entscheidet"]

@@ -46,7 +46,7 @@ Unternehmen lassen Absatzmengen und Bestellungen zunehmend von KI-Systemen vorsc
 | 3 | Governance-Gremium | Richtlinien, Schwellenwerte, Überprüfung |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Prognose"] --> B{"Abweichung im Rahmen?"}
   B -- ja --> C["Bestellung"]
   B -- nein --> D["Planung prüft"] --> E{"Einmalig?"}

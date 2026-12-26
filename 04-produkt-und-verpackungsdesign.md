@@ -33,7 +33,7 @@ Ich habe die Wünsche der Marken gesammelt, daraus klare Vorgaben gemacht und di
 | 5. Freigabe | Marke bestätigt, Hersteller erhält die Daten | der freigegebene Stand eindeutig ist |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Vorgaben sammeln"] --> B["Entwurf"] --> C["Rückmeldung in einer Liste"] --> D{"Alle Punkte erledigt?"}
   D -- nein --> E["Korrektur"] --> C
   D -- ja --> F["Freigabe durch die Marke"] --> G["Daten an den Hersteller"]

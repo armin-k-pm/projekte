@@ -42,7 +42,7 @@ Ich habe entschieden, welche Werkzeuge gebaut werden, Anforderungen und Abnahmek
 So kommt eine Änderung auf die Live-Seite:
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Anforderung"] --> B["Umsetzung"] --> C["Testumgebung"] --> D{"Abnahme bestanden?"}
   D -- nein --> B
   D -- ja --> E["Backup"] --> F["Freigabe"] --> G["Live"]

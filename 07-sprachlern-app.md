@@ -55,7 +55,7 @@ Zielgruppe, Funktionsumfang, Preismodell und Plattformwahl lagen bei mir, ebenso
 | Lernen | zusätzliche Erklärungen | Monatsgrenze, damit das Abo seine Kosten deckt |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Neue Funktion"] --> B{"Kostet jede Nutzung Geld?"}
   B -- nein --> C["In allen Stufen möglich"]
   B -- ja --> D{"Vom Abo gedeckt?"}
