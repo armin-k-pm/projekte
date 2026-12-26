@@ -42,7 +42,7 @@ flowchart LR
   A["Anforderungen"] --> B["Partnerwahl"] --> C["Umsetzung"]
   C --> D{"Fachfälle geprüft?"}
   D -- nein --> C
-  D -- ja --> E["Support und Betrieb vorbereiten"] --> F["Start 2016"] --> G["Betrieb und Prüfungen"] --> H["Einstellung 2021"]
+  D -- ja --> E["Support vorbereiten"] --> F["Start und Betrieb"] --> H["Einstellung"]
 ```
 
 Die Vorbereitung von Support und Backoffice lief teilweise neben der Umsetzung. Ohne geprüfte Fehlerfälle und ohne geklärte Eskalationswege sollte kein Kartenverkauf beginnen.

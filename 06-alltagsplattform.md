@@ -43,9 +43,9 @@ So kommt eine Änderung auf die Live-Seite:
 
 ```mermaid
 flowchart LR
-  A["Anforderung mit Abnahmekriterien"] --> B["Umsetzung"] --> C["Testumgebung"] --> D{"Abnahme bestanden?"}
+  A["Anforderung"] --> B["Umsetzung"] --> C["Testumgebung"] --> D{"Abnahme bestanden?"}
   D -- nein --> B
-  D -- ja --> E["Backup und Rückweg geprüft"] --> F["Freigabe"] --> G["Live"]
+  D -- ja --> E["Backup"] --> F["Freigabe"] --> G["Live"]
 ```
 
 ## Entscheidungen
